@@ -98,11 +98,12 @@
    To pull live from Google Sheets instead, publish each tab to the web as CSV
    (File > Share > Publish to web) and paste the links below. */
 const SOURCES = {
-  hitters:  { live: "", file: "data/hitters.csv" },
+  hitters:  { live: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSTdzBSqoPML3bjpVFOKGOGA7V6XolONd_rnfDIj7BZ_9UszG8yqk2TIJBAUvrmWooj5FjN--iKsNek/pub?output=csv", file: "data/hitters.csv" },
   pitchers: { live: "", file: "data/pitchers.csv" }
 };
 const TEXT_COLS = new Set(["Player","Team","Rd","Pos","Level","School"]);
-const SEARCH_COLS = ["Player","Team","Pos","School","Level"];
+// what the search box looks at (Level is left out: nearly every row is "A")
+const SEARCH_COLS = ["Player","Team","Pos","School"];
 // first click sorts these lowest-first (where low is good, or it's a draft slot/age)
 const LOW_FIRST = {
   hitters:  new Set(["Pick","Age","K%","SO","CS"]),
@@ -147,10 +148,14 @@ async function load(tab){
   try{
     if(!src.live) throw 0;
     const r = await fetch(src.live,{cache:"no-store"}); if(!r.ok) throw 0; text = await r.text();
+    if(!/^\s*Player,/m.test(text)) throw 0;
   }catch(e){
     const r = await fetch(src.file); text = await r.text();
   }
-  const rows = parseCSV(text);
+  let rows = parseCSV(text);
+  // drop blank/extra columns the published sheet can add
+  const keep = rows[0].map((h,i)=>h.trim()!=="" ? i : -1).filter(i=>i>=0);
+  rows = rows.map(r=>keep.map(i=>(r[i]||"").trim())).filter(r=>r[0]!=="");
   const header = rows[0];
   const body = rows.slice(1).map((r,i)=>({ cells:r, i, hay: SEARCH_COLS.map(c=>r[header.indexOf(c)]||"").join(" ").toLowerCase() }));
   return state.data[tab] = { header, body };
