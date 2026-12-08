@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 MLB Draft Class: Pro Debut Stats | The Data Dugout</title>
+<meta name="description" content="Search the 2026 MLB Draft class's pro debut stats: every draftee who played affiliated minor league ball in 2026. Compiled by The Data Dugout.">
+<style>
+  :root{
+    --navy:#0f2340; --navy-2:#1b3560; --accent:#d4a017; --bg:#f5f6f8; --card:#fff;
+    --text:#1a1f2b; --muted:#6b7280; --line:#e3e6eb; --hl:#fff6cc; --row-hover:#f0f4fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+  header{background:var(--navy);color:#fff;padding:28px 20px 22px}
+  .wrap{max-width:1280px;margin:0 auto}
+  .brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{margin:6px 0 4px;font-size:clamp(22px,3.4vw,32px);line-height:1.15}
+  .sub{color:#c9d3e3;font-size:14px;margin:0}
+  main{padding:20px}
+  .controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+  .tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+  .tab{border:0;background:none;padding:9px 18px;font-size:15px;font-weight:600;color:var(--muted);border-radius:8px;cursor:pointer}
+  .tab[aria-selected="true"]{background:var(--navy);color:#fff}
+  .search{flex:1 1 320px;position:relative}
+  .search input{width:100%;padding:12px 40px 12px 42px;font-size:16px;border:2px solid var(--line);border-radius:10px;background:var(--card);outline:none}
+  .search input:focus{border-color:var(--navy-2)}
+  .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted)}
+  .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:20px;color:var(--muted);cursor:pointer;display:none;padding:4px 8px}
+  .count{font-size:14px;color:var(--muted);white-space:nowrap}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .scroll{overflow:auto;max-height:75vh}
+  table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+  th,td{padding:8px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+  th{position:sticky;top:0;background:var(--navy-2);color:#fff;font-weight:600;cursor:pointer;user-select:none;z-index:2}
+  th:hover{background:var(--navy)}
+  th .arrow{opacity:.5;font-size:10px;margin-left:3px}
+  th.sorted .arrow{opacity:1;color:var(--accent)}
+  td.txt,th.txt{text-align:left}
+  th:first-child,td:first-child{position:sticky;left:0;z-index:1}
+  th:first-child{z-index:3}
+  td:first-child{background:var(--card);font-weight:600;box-shadow:1px 0 0 var(--line)}
+  tbody tr:hover td{background:var(--row-hover)}
+  mark{background:var(--hl);color:inherit;padding:0 1px;border-radius:2px}
+  .empty{padding:40px;text-align:center;color:var(--muted)}
+  .small{font-size:11px;color:var(--muted);font-weight:400}
+  details{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:14px}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin:10px 0;color:#374151}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 20px 36px}
+  footer a{color:var(--navy-2)}
+  @media (max-width:600px){main{padding:12px}th,td{padding:7px 8px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">The Data Dugout</div>
+    <h1>2026 MLB Draft Class: Pro Debut Stats</h1>
+    <p class="sub">Every 2026 draftee who logged affiliated minor league stats. Data via MLB Stats API.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="hitters" aria-selected="true">Hitters</button>
+      <button class="tab" role="tab" data-tab="pitchers" aria-selected="false">Pitchers</button>
+    </div>
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="text" enterkeyhint="search" placeholder="Search a player, team, position or school…" autocomplete="off" aria-label="Search">
+      <button class="clear" id="clear" aria-label="Clear search">×</button>
+    </div>
+    <div class="count" id="count"></div>
+  </div>
+
+  <div class="card">
+    <div class="scroll"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+    <div class="empty" id="empty" hidden>No players match that search.</div>
+  </div>
+
+  <details>
+    <summary>About this data</summary>
+    <p><strong>Source:</strong> MLB Stats API (statsapi.mlb.com): the 2026 draft list plus each draftee's 2026 regular-season minor league stats. Pulled Dec 3, 2026. Compiled by The Data Dugout.</p>
+    <p><strong>Coverage:</strong> 223 of 613 draftees logged affiliated minor league stats (149 hitters, 75 pitchers; Augie Lopez appears on both). The API showed no 2026 complex-league (ACL/FCL) stats for any draftee, so everyone here played at Single-A or High-A.</p>
+    <p><strong>Default order:</strong> Hitters with 50+ PA ranked by OPS, then everyone under 50 PA. Pitchers with 10+ IP ranked by K-BB%, then the rest. Click any column header to sort.</p>
+    <p><strong>Formulas:</strong> AVG = H/AB; OBP = (H+BB+HBP)/(AB+BB+HBP+SF); SLG = total bases/AB; ISO = SLG−AVG; BB% and K% per PA. Pitchers: ERA, WHIP, and K%, BB%, K-BB% per batter faced. IP uses baseball notation (10.1 = 10⅓ innings).</p>
+    <p><strong>Labels:</strong> Level lists every level a player appeared at (A/A+ = promoted). Rd uses MLB's labels for supplemental picks: PPI = Prospect Promotion Incentive, CB-A / CB-B = Competitive Balance rounds, SUP-2 = supplemental 2nd round, 4C = compensation pick. Age is current age, not age on draft day.</p>
+  </details>
+</main>
+
+<footer>Compiled by <strong>The Data Dugout</strong></footer>
+
+<script>
+/* ---- Data sources ----
+   By default the page reads the CSV files in /data.
+   To pull live from Google Sheets instead, publish each tab to the web as CSV
+   (File > Share > Publish to web) and paste the links below. */
+const SOURCES = {
+  hitters:  { live: "", file: "data/hitters.csv" },
+  pitchers: { live: "", file: "data/pitchers.csv" }
+};
+const TEXT_COLS = new Set(["Player","Team","Rd","Pos","Level","School"]);
+const SEARCH_COLS = ["Player","Team","Pos","School","Level"];
+// first click sorts these lowest-first (where low is good, or it's a draft slot/age)
+const LOW_FIRST = {
+  hitters:  new Set(["Pick","Age","K%","SO","CS"]),
+  pitchers: new Set(["Pick","Age","ERA","WHIP","BB%","H","R","ER","HR","BB","HBP"])
+};
+
+function parseCSV(text){
+  const rows=[]; let row=[], cell="", q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){cell+='"';i++;} else q=false; } else cell+=c; }
+    else if(c==='"') q=true;
+    else if(c===','){ row.push(cell); cell=""; }
+    else if(c==='\n'||c==='\r'){ if(c==='\r'&&text[i+1]==='\n') i++; row.push(cell); if(row.some(v=>v!=="")) rows.push(row); row=[]; cell=""; }
+    else cell+=c;
+  }
+  row.push(cell); if(row.some(v=>v!=="")) rows.push(row);
+  // skip any title/search lines above the real header row
+  const h = rows.findIndex(r=>r[0]==="Player");
+  return h>=0 ? rows.slice(h) : rows;
+}
+
+// IP like 10.1 = 10 1/3
+function sortVal(col,v){
+  if(TEXT_COLS.has(col)){
+    if(col==="Rd"){ const n=parseFloat(v); return isNaN(n)?0.5:n; } // supplemental rounds sort near the front
+    return v.toLowerCase();
+  }
+  if(v==="") return -Infinity;
+  if(col==="IP"){ const [w,f="0"]=v.split("."); return +w + (+f)/3; }
+  return parseFloat(v.replace("%",""));
+}
+
+const state = { tab:"hitters", data:{}, sort:{col:null,dir:1}, q:"" };
+const $ = s=>document.querySelector(s);
+const thead=$("#tbl thead"), tbody=$("#tbl tbody");
+
+async function load(tab){
+  if(state.data[tab]) return state.data[tab];
+  const src = SOURCES[tab];
+  let text;
+  try{
+    if(!src.live) throw 0;
+    const r = await fetch(src.live,{cache:"no-store"}); if(!r.ok) throw 0; text = await r.text();
+  }catch(e){
+    const r = await fetch(src.file); text = await r.text();
+  }
+  const rows = parseCSV(text);
+  const header = rows[0];
+  const body = rows.slice(1).map((r,i)=>({ cells:r, i, hay: SEARCH_COLS.map(c=>r[header.indexOf(c)]||"").join(" ").toLowerCase() }));
+  return state.data[tab] = { header, body };
+}
+
+function esc(s){ return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function highlight(s, terms){
+  let out = esc(s);
+  if(!terms.length) return out;
+  const re = new RegExp("("+terms.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");
+  return out.replace(re,"<mark>$1</mark>");
+}
+
+function render(){
+  const d = state.data[state.tab]; if(!d) return;
+  const {header, body} = d;
+  const {col, dir} = state.sort;
+  thead.innerHTML = "<tr>"+header.map(h=>{
+    const s = h===col;
+    return `<th class="${TEXT_COLS.has(h)?"txt":""} ${s?"sorted":""}" data-col="${esc(h)}">${esc(h)}<span class="arrow">${s?(dir>0?"▲":"▼"):"⇅"}</span></th>`;
+  }).join("")+"</tr>";
+
+  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  let rows = body.filter(r=>terms.every(t=>r.hay.includes(t)));
+  if(col){
+    const ci = header.indexOf(col);
+    rows = rows.slice().sort((a,b)=>{
+      const x=sortVal(col,a.cells[ci]||""), y=sortVal(col,b.cells[ci]||"");
+      return (x<y?-1:x>y?1:a.i-b.i)*dir;
+    });
+  }
+  const searchIdx = new Set(SEARCH_COLS.map(c=>header.indexOf(c)));
+  tbody.innerHTML = rows.map(r=>"<tr>"+header.map((h,ci)=>{
+    const v = r.cells[ci]||"";
+    return `<td class="${TEXT_COLS.has(h)?"txt":""}">${searchIdx.has(ci)?highlight(v,terms):esc(v)}</td>`;
+  }).join("")+"</tr>").join("");
+
+  $("#empty").hidden = rows.length>0;
+  const label = state.tab==="hitters"?"hitters":"pitchers";
+  $("#count").textContent = terms.length ? `${rows.length} of ${body.length} ${label}` : `${body.length} ${label}`;
+  $("#clear").style.display = state.q ? "block" : "none";
+}
+
+thead.addEventListener("click",e=>{
+  const th = e.target.closest("th"); if(!th) return;
+  const c = th.dataset.col;
+  if(state.sort.col===c) state.sort.dir*=-1;
+  else state.sort = {col:c, dir: (TEXT_COLS.has(c) || LOW_FIRST[state.tab].has(c)) ? 1 : -1};
+  render();
+});
+
+let t;
+$("#q").addEventListener("input",e=>{ clearTimeout(t); t=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },80); });
+$("#clear").addEventListener("click",()=>{ $("#q").value=""; state.q=""; render(); $("#q").focus(); });
+
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",async()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x===b));
+  state.tab=b.dataset.tab; state.sort={col:null,dir:1};
+  await load(state.tab); render();
+}));
+
+(async()=>{ await load("hitters"); render(); load("pitchers"); })();
+</script>
+</body>
+</html>

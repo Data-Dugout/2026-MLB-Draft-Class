@@ -1,0 +1,150 @@
+Player,Team,Pick,Rd,Pos,Level,Age,PA,AVG,OBP,SLG,OPS,HR,SB,BB%,K%,ISO,G,AB,H,2B,3B,R,RBI,BB,SO,HBP,SF,CS,School
+Anthony Potestio,New York Yankees,338,11,SS,A,22,80,.333,.513,.684,1.197,5,4,23.8%,17.5%,.351,19,57,19,3,1,16,17,19,14,3,1,1,UC San Diego
+Ace Reese,Seattle Mariners,24,1,3B,A,21,100,.440,.530,.667,1.197,3,2,19.0%,12.0%,.227,21,75,33,8,0,21,19,19,12,1,5,0,Mississippi State
+Weber Neels,Arizona Diamondbacks,566,19,C,A,23,56,.365,.411,.750,1.161,3,0,3.6%,23.2%,.385,12,52,19,11,0,9,10,2,13,2,0,0,Minnesota
+Joe Tiroly,San Diego Padres,215,7,2B,A,21,71,.323,.380,.692,1.073,7,0,7.0%,19.7%,.369,17,65,21,3,0,8,16,5,14,1,0,2,Virginia
+Logan Hughes,Houston Astros,17,1,OF,A,21,97,.333,.443,.605,1.048,4,8,13.4%,20.6%,.272,21,81,27,8,1,18,27,13,20,3,0,2,Texas Tech
+Gavin Grahovac,Los Angeles Angels,81,3,1B,A,21,107,.304,.402,.641,1.043,8,13,12.1%,27.1%,.337,24,92,28,5,1,21,18,13,29,2,0,1,Texas A&M
+Tyce Armstrong,New York Yankees,578,19,1B,A,23,86,.310,.407,.634,1.041,6,2,15.1%,23.3%,.324,21,71,22,5,0,20,23,13,20,0,2,0,Baylor
+Reece Moroney,Philadelphia Phillies,309,10,SS,A,21,66,.429,.515,.518,1.033,0,0,15.2%,27.3%,.089,14,56,24,3,1,12,8,10,18,0,0,1,Rhode Island
+Braden Holcomb,Chicago White Sox,345,12,OF,A/A+,22,66,.321,.424,.607,1.031,2,2,13.6%,27.3%,.286,15,56,18,6,2,11,12,9,18,1,0,0,Vanderbilt
+Jake Bennett,Toronto Blue Jays,252,8,C,A,22,85,.278,.388,.639,1.027,7,1,9.4%,32.9%,.361,23,72,20,3,1,15,22,8,28,5,0,0,Dallas Baptist
+Drew Burress,Athletics,8,1,OF,A,21,137,.291,.431,.591,1.022,7,14,16.8%,27.7%,.300,28,110,32,6,3,31,16,23,38,4,0,1,Georgia Tech
+Tanner Mally,San Francisco Giants,508,17,OF,A,22,107,.383,.523,.494,1.017,0,8,18.7%,15.0%,.111,24,81,31,3,3,25,18,20,16,5,1,1,Western Michigan
+Ryan Tayman,New York Mets,270,9,C,A,21,95,.316,.432,.579,1.011,5,0,13.7%,16.8%,.263,21,76,24,5,0,16,17,13,16,4,2,0,Cal Poly
+Daniel Jackson,Colorado Rockies,37,CB-A,C,A,22,98,.309,.408,.593,1.001,6,3,14.3%,22.4%,.284,22,81,25,5,0,20,19,14,22,1,2,0,Georgia
+Hayden Yost,Seattle Mariners,162,5,OF,A,21,114,.298,.404,.596,.999,7,1,13.2%,22.8%,.298,24,94,28,5,1,22,25,15,26,3,2,1,Florida
+Isaiah Lane,Minnesota Twins,377,13,SS,A,21,93,.288,.430,.548,.978,2,3,19.4%,22.6%,.260,23,73,21,5,4,9,18,18,21,1,1,2,Hope International
+Owen Hull,Boston Red Sox,67,CB-B,OF,A+,22,117,.337,.436,.531,.967,3,1,13.7%,14.5%,.194,24,98,33,10,0,17,20,16,17,2,1,5,North Carolina
+Colby Turner,Minnesota Twins,347,12,2B,A,22,110,.330,.436,.505,.942,3,7,10.0%,17.3%,.176,25,91,30,5,1,19,24,11,19,7,1,2,Michigan
+Justin Lebron,Cincinnati Reds,18,1,SS,A+,22,104,.292,.346,.594,.940,8,6,7.7%,26.9%,.302,23,96,28,5,0,22,16,8,28,0,0,2,Alabama
+Carson Tinney,Minnesota Twins,43,2,C,A,21,105,.203,.400,.532,.932,8,1,21.9%,26.7%,.329,24,79,16,2,0,25,15,23,28,3,0,1,Texas
+John Smith III,New York Mets,570,19,OF,A/A+,23,67,.305,.373,.542,.916,3,4,6.0%,16.4%,.237,15,59,18,5,0,11,10,4,11,3,1,1,Central Florida
+Caleb Johnson,Los Angeles Dodgers,403,13,SS,A,22,96,.293,.375,.537,.912,5,9,11.5%,26.0%,.244,22,82,24,5,0,19,19,11,25,1,2,1,Jacksonville State
+Jaxon Willits,Los Angeles Angels,141,5,SS,A,22,119,.305,.437,.474,.911,3,11,18.5%,23.5%,.168,26,95,29,7,0,21,13,22,28,1,1,1,Oklahoma
+Alex Sosa,Athletics,172,6,C,A,22,77,.290,.403,.500,.903,3,1,16.9%,15.6%,.210,18,62,18,4,0,10,13,13,12,0,2,0,Miami
+Henry Ford,Seattle Mariners,191,6,3B,A,22,56,.255,.375,.511,.886,4,1,12.5%,28.6%,.255,13,47,12,0,0,8,15,7,16,2,0,1,Tennessee
+Alejandro Garza,Cleveland Guardians,453,15,3B,A,21,84,.347,.405,.472,.877,0,10,10.7%,14.3%,.125,18,72,25,7,1,11,15,9,12,0,3,1,Cal Poly
+Owen Nowak,Houston Astros,361,12,OF,A,21,93,.303,.424,.447,.871,0,5,12.9%,14.0%,.145,22,76,23,5,3,15,6,12,13,4,0,1,Middle Tennessee State
+Caden Sorrell,Chicago Cubs,62,2,OF,A,21,95,.295,.347,.523,.870,5,8,6.3%,33.7%,.227,22,88,26,1,2,16,18,6,32,1,0,2,Texas A&M
+Kaden Carpenter,Texas Rangers,267,9,RF,A,23,135,.229,.393,.476,.869,6,8,17.8%,25.2%,.248,31,105,24,4,2,30,18,24,34,5,1,2,Utah Valley
+Owen Henne,St. Louis Cardinals,175,6,SS,A,21,67,.218,.358,.509,.867,4,1,13.4%,16.4%,.291,16,55,12,4,0,13,15,9,11,3,0,0,Seton Hill
+Jack Natili,Colorado Rockies,76,3,C,A,21,67,.250,.348,.518,.866,4,0,9.0%,28.4%,.268,15,56,14,3,0,11,11,6,19,3,1,0,Cincinnati
+Paul Schoenfeld,Arizona Diamondbacks,236,8,OF,A,23,71,.297,.366,.500,.866,2,6,7.0%,15.5%,.203,17,64,19,5,1,12,14,5,11,2,0,0,West Virginia
+Clay Burdette,Chicago White Sox,195,7,OF,A,22,126,.274,.381,.481,.862,2,13,11.1%,36.5%,.208,29,106,29,4,6,24,22,14,46,5,1,2,Xavier
+Vahn Lackey,Minnesota Twins,3,1,C,A/A+,21,124,.250,.435,.424,.859,3,13,22.6%,19.4%,.174,25,92,23,3,2,21,16,28,24,3,1,2,Georgia Tech
+Grayson Fitzwater,Chicago White Sox,375,13,1B,A,22,126,.271,.365,.486,.851,4,0,12.7%,31.0%,.215,29,107,29,7,2,16,28,16,39,1,2,0,Virginia Military Institute
+Ryder Helfrick,Arizona Diamondbacks,15,1,C,A,21,110,.245,.327,.521,.849,5,0,11.8%,26.4%,.277,24,94,23,7,2,20,17,13,29,0,3,0,Arkansas
+Carsten Sabathia III,Milwaukee Brewers,611,20,1B,A,23,84,.288,.381,.466,.847,3,1,13.1%,27.4%,.178,21,73,21,4,0,9,12,11,23,0,0,0,Houston
+Carson Kerce,Arizona Diamondbacks,53,2,SS,A,22,115,.295,.417,.421,.838,2,7,14.8%,19.1%,.126,25,95,28,6,0,22,12,17,22,3,0,1,Georgia Tech
+Aiden Robbins,New York Mets,92,3,OF,A/A+,21,111,.281,.378,.458,.837,5,3,12.6%,24.3%,.177,26,96,27,2,0,11,18,14,27,1,0,0,Texas
+Sawyer Strosnider,Milwaukee Brewers,66,2,OF,A+,21,103,.276,.388,.448,.837,2,7,11.7%,29.1%,.172,22,87,24,5,2,15,14,12,30,4,0,0,TCU
+Aaron Piasecki,Houston Astros,241,8,SS,A,23,86,.333,.419,.417,.835,0,5,14.0%,15.1%,.083,21,72,24,6,0,11,15,12,13,0,2,4,Troy
+Elliot Lascelles,San Diego Padres,60,2,SS,A,18,64,.321,.406,.429,.835,0,6,10.9%,15.6%,.107,15,56,18,4,1,11,5,7,10,1,0,0,Upper Canada College HS
+Ty Head,Baltimore Orioles,46,2,OF,A/A+,21,83,.310,.395,.437,.832,2,12,10.8%,24.1%,.127,21,71,22,1,1,14,7,9,20,1,0,2,North Carolina State
+Paul Gutierrez-Contreras II,New York Yankees,127,4,OF,A,21,74,.283,.392,.433,.825,2,4,13.5%,13.5%,.150,16,60,17,1,1,13,11,10,10,2,2,2,Cal State Fullerton
+Avery Ortiz,Washington Nationals,526,18,IF,A,21,72,.246,.361,.459,.820,3,2,15.3%,33.3%,.213,18,61,15,4,0,11,12,11,24,0,0,0,Oklahoma State
+Cort MacDonald,Colorado Rockies,554,19,OF,A,23,84,.288,.354,.466,.819,1,1,9.5%,7.1%,.178,20,73,21,4,3,11,13,8,6,0,1,1,Stanford
+Dean West,Toronto Blue Jays,222,7,OF,A,22,63,.244,.492,.317,.809,0,3,27.0%,7.9%,.073,19,41,10,3,0,8,6,17,5,4,1,2,UCLA
+Evan Morrison,Texas Rangers,297,10,SS,A+,23,64,.321,.393,.415,.809,0,6,9.4%,14.1%,.094,16,53,17,5,0,7,8,6,9,1,1,2,Grand Valley St U
+Jake Brown,Seattle Mariners,65,2,OF,A,21,109,.313,.358,.444,.802,2,7,7.3%,11.0%,.131,24,99,31,7,0,14,13,8,12,0,2,4,LSU
+Ben Tryon,Houston Astros,511,17,IF,A,22,51,.267,.353,.444,.797,2,1,11.8%,25.5%,.178,13,45,12,2,0,7,6,6,13,0,0,1,Dallas Baptist
+Jake Schaffner,Boston Red Sox,20,1,SS,A+,22,116,.315,.362,.435,.797,1,5,6.0%,18.1%,.120,23,108,34,6,2,19,15,7,21,1,0,0,North Carolina
+Dalton Wentz,San Francisco Giants,478,16,3B,A+,21,57,.265,.368,.429,.797,1,3,14.0%,33.3%,.163,13,49,13,5,0,9,10,8,19,0,0,0,Wake Forest
+Diego Castellanos,New York Yankees,428,14,OF,A,21,80,.275,.375,.420,.795,3,3,12.5%,12.5%,.145,19,69,19,1,0,13,9,10,10,1,0,1,Saint Mary's
+Gabe Camacho,St. Louis Cardinals,534,18,OF,A,21,89,.282,.371,.423,.794,1,1,3.4%,20.2%,.141,24,78,22,8,0,12,10,3,18,8,0,0,UC San Diego
+Carter Beck,Atlanta Braves,26,PPI,OF,A/A+,21,135,.283,.400,.389,.789,2,11,16.3%,17.8%,.106,29,113,32,4,1,18,13,22,24,0,0,3,Indiana State
+Sherman Johnson,Cincinnati Reds,212,7,3B,A,21,57,.300,.368,.420,.788,1,2,10.5%,19.3%,.120,13,50,15,3,0,7,9,6,11,0,1,0,North Carolina State
+Deiten Lachance,Cleveland Guardians,184,6,C,A,21,75,.281,.333,.453,.786,2,7,8.0%,17.3%,.172,17,64,18,5,0,12,11,6,13,1,4,0,Oklahoma
+Nu'u Contrades,San Diego Padres,186,6,SS,A,23,98,.250,.357,.429,.786,3,7,13.3%,19.4%,.179,25,84,21,6,0,18,13,13,19,1,0,2,Arizona State
+Kam Durnin,Houston Astros,121,4,SS,A,22,91,.267,.385,.400,.785,2,10,13.2%,26.4%,.133,20,75,20,4,0,20,10,12,24,3,1,1,Missouri
+Dean Toigo,New York Yankees,608,20,OF,A+,24,90,.300,.378,.400,.778,0,2,8.9%,26.7%,.100,22,80,24,4,2,10,9,8,24,2,0,2,Arizona State
+Kuhio Aloy,New York Mets,330,11,OF,A,21,93,.211,.355,.421,.776,4,5,15.1%,24.7%,.211,22,76,16,4,0,15,14,14,23,3,0,0,Arkansas
+Will Gasparino,Philadelphia Phillies,161,5,OF,A,21,93,.250,.387,.382,.769,2,5,14.0%,22.6%,.132,20,76,19,2,1,15,8,13,21,4,0,4,UCLA
+Lucas Moore,Cleveland Guardians,155,5,OF,A,21,57,.300,.386,.380,.766,0,5,12.3%,21.1%,.080,12,50,15,4,0,11,7,7,12,0,0,2,Louisville
+Chris McHugh,San Diego Padres,335,11,1B,A,21,71,.286,.352,.413,.765,1,2,5.6%,23.9%,.127,17,63,18,5,0,6,3,4,17,3,1,3,North Carolina State
+Corey Nunez,Chicago Cubs,427,14,3B,A,22,108,.283,.389,.370,.758,0,5,11.1%,12.0%,.087,27,92,26,8,0,19,9,12,13,4,0,1,UC Santa Barbara
+Chris Rembert,Pittsburgh Pirates,51,SUP-2,2B,A,21,82,.284,.415,.343,.758,0,9,17.1%,24.4%,.060,18,67,19,4,0,10,4,14,20,1,0,3,Auburn
+Alex Conover,San Diego Padres,134,4C,OF,A,21,87,.263,.356,.395,.751,2,9,6.9%,16.1%,.132,20,76,20,4,0,12,17,6,14,5,0,1,Oklahoma State
+Roman Martin,Athletics,111,4,SS,A,22,122,.253,.410,.337,.747,0,7,13.1%,21.3%,.084,26,95,24,8,0,17,13,16,26,10,1,0,UCLA
+Caleb Klein,Atlanta Braves,442,15,OF,A,22,106,.310,.425,.322,.746,0,18,17.0%,22.6%,.011,24,87,27,1,0,13,11,18,24,0,1,2,Southeast Missouri St U
+Jake Berkland,Chicago White Sox,555,19,SS,A,21,75,.220,.466,.280,.746,0,10,29.3%,18.7%,.060,20,50,11,1,1,17,4,22,14,1,0,4,Minnesota St U Mankato
+Caden Bogenpohl,Philadelphia Phillies,64,2,OF,A,21,80,.264,.325,.417,.742,2,0,8.8%,28.8%,.153,20,72,19,5,0,7,11,7,23,0,1,0,Missouri State
+Parker Brosius,Atlanta Braves,262,9,OF,A,23,112,.195,.360,.379,.740,3,13,16.1%,22.3%,.184,27,87,17,5,1,16,6,18,25,5,1,3,Georgia Tech
+Jayden Lobliner,St. Louis Cardinals,264,9,C,A,22,54,.220,.278,.460,.738,4,1,5.6%,44.4%,.240,14,50,11,0,0,6,10,3,24,1,0,0,San Diego
+Eric Guevara,Miami Marlins,205,7,SS,A,22,61,.240,.377,.360,.737,2,6,18.0%,24.6%,.120,16,50,12,0,0,11,7,11,15,0,0,0,Auburn
+Jacob Lombard,Miami Marlins,14,1,SS,A,19,99,.220,.343,.390,.734,4,11,13.1%,39.4%,.171,22,82,18,2,0,15,17,13,39,3,1,2,Gulliver Prep HS
+Robbie Lavey,San Diego Padres,124,4,C,A+,21,63,.241,.302,.431,.733,2,1,7.9%,30.2%,.190,16,58,14,5,0,6,12,5,19,0,0,0,George Washington
+Zion Rose,Kansas City Royals,6,1,CF,A+,21,90,.268,.389,.338,.727,1,14,15.6%,17.8%,.070,19,71,19,2,0,16,11,14,16,2,3,1,Louisville
+Ryan Wynn,Seattle Mariners,220,7,SS,A,22,97,.244,.361,.366,.727,2,4,11.3%,30.9%,.122,24,82,20,4,0,17,9,11,30,4,0,0,Georgia
+Gable Mitchell,Toronto Blue Jays,193,6,SS,A+,23,109,.236,.367,.360,.727,2,3,11.0%,18.3%,.124,25,89,21,5,0,15,11,12,20,7,1,1,Iowa
+Macon Winslow,Philadelphia Phillies,190,6,C,A,21,85,.230,.329,.392,.721,2,0,10.6%,25.9%,.162,19,74,17,4,1,9,15,9,22,2,0,0,North Carolina
+Eric Booth Jr.,Baltimore Orioles,7,1,OF,A,18,82,.284,.390,.328,.719,0,3,14.6%,23.2%,.045,18,67,19,3,0,9,9,12,19,1,2,2,Oak Grove HS
+Brennan Hudson,Chicago Cubs,607,20,C,A+,22,68,.200,.353,.364,.717,2,0,17.6%,32.4%,.164,19,55,11,3,0,5,13,12,22,1,0,0,U Georgia
+Andrew Williamson,St. Louis Cardinals,68,CB-B,OF,A+,21,88,.189,.295,.419,.714,5,3,11.4%,29.5%,.230,20,74,14,2,0,14,14,10,26,2,2,2,Central Florida
+Aidan Teel,Minnesota Twins,317,11,OF,A,22,77,.238,.364,.349,.713,0,5,15.6%,26.0%,.111,19,63,15,5,1,6,9,12,20,1,1,1,Mississippi State
+Caden Ferraro,St. Louis Cardinals,86,3,OF,A+,22,85,.216,.306,.405,.711,3,0,10.6%,22.4%,.189,21,74,16,3,1,8,12,9,19,1,1,1,Texas Tech
+Trey Ebel,Milwaukee Brewers,25,1,SS,A,18,59,.190,.424,.286,.709,1,2,27.1%,22.0%,.095,13,42,8,1,0,9,5,16,13,1,0,1,Corona HS
+Colton Coates,Boston Red Sox,484,16,SS,A,21,74,.258,.365,.339,.704,0,1,14.9%,13.5%,.081,16,62,16,3,1,11,9,11,10,0,1,2,Louisiana Tech
+Erick Dessens,Cleveland Guardians,393,13,OF,A,21,63,.220,.365,.320,.685,1,3,14.3%,27.0%,.100,16,50,11,2,0,7,6,9,17,3,1,2,Sacramento State
+Camden Johnson,Kansas City Royals,269,9,SS,A,22,84,.224,.333,.343,.677,1,13,13.1%,32.1%,.119,21,67,15,1,2,6,14,11,27,2,4,4,Oklahoma
+Brayden Martin,Toronto Blue Jays,342,11,3B,A,21,64,.222,.453,.222,.675,0,4,28.1%,18.8%,.000,21,45,10,0,0,7,6,18,12,1,0,1,Maryland
+Eric Becker,Cincinnati Reds,58,2,SS,A+,21,95,.205,.298,.373,.671,3,1,6.3%,22.1%,.169,21,83,17,5,0,11,11,6,21,5,0,2,Virginia
+Mulivai Levu,Cincinnati Reds,70,CB-B,1B,A,22,91,.218,.319,.346,.665,2,0,11.0%,16.5%,.128,21,78,17,4,0,11,12,10,15,2,1,0,UCLA
+Jack Spanier,Arizona Diamondbacks,386,13,SS,A,22,65,.283,.338,.317,.655,0,3,7.7%,20.0%,.033,16,60,17,2,0,14,9,5,13,0,0,0,Minnesota
+Brayden Bakes,Philadelphia Phillies,399,13,OF,A,22,52,.208,.255,.396,.651,2,2,5.8%,34.6%,.188,12,48,10,3,0,5,3,3,18,0,0,0,Illinois State
+Damian Ruiz,Cincinnati Reds,272,9,OF,A+,22,51,.186,.300,.349,.649,2,3,9.8%,25.5%,.163,13,43,8,1,0,7,5,5,13,2,0,0,Arkansas
+Jake Duer,Arizona Diamondbacks,536,18,OF,A,23,56,.224,.286,.347,.633,0,0,8.9%,19.6%,.122,15,49,11,4,1,5,6,5,11,0,2,0,Texas A&M
+Kyle Jones,Milwaukee Brewers,102,3,OF,A,21,105,.250,.324,.304,.628,1,7,10.5%,19.0%,.054,23,92,23,2,0,12,15,11,20,0,2,2,Florida
+Ryan Cooney,Toronto Blue Jays,103,3,SS,A,22,90,.200,.311,.307,.618,2,3,12.2%,23.3%,.107,23,75,15,2,0,11,10,11,21,2,2,0,Oregon
+Cashel Dugger,Washington Nationals,256,9,C,A,21,64,.167,.344,.271,.615,0,0,18.8%,26.6%,.104,17,48,8,3,1,6,6,12,17,2,2,1,UCLA
+Brandon Crabtree,Texas Rangers,477,16,3B,A/A+,22,63,.218,.317,.291,.608,0,0,9.5%,7.9%,.073,15,55,12,2,1,7,7,6,5,2,0,0,Catawba
+Bryce Chance,Toronto Blue Jays,312,10,OF,A+,24,103,.236,.324,.281,.604,0,4,11.7%,10.7%,.045,24,89,21,4,0,14,11,12,11,0,1,1,Mississippi State
+Jimmy Anderson,Baltimore Orioles,142,5,SS,A,21,91,.211,.330,.263,.593,0,5,12.1%,20.9%,.053,21,76,16,4,0,7,7,11,19,3,1,1,Heartland CC
+Luke Nixon,San Francisco Giants,150,5,2B,A,22,54,.213,.315,.277,.591,0,2,13.0%,20.4%,.064,12,47,10,3,0,10,6,7,11,0,0,0,North Carolina State
+Martin Shelar,Boston Red Sox,274,9,OF,A,19,60,.189,.283,.302,.585,1,2,10.0%,31.7%,.113,13,53,10,3,0,4,7,6,19,1,0,3,Marist School
+Jacob Jarrell,Atlanta Braves,232,8,C,A/A+,24,58,.184,.298,.286,.584,0,1,10.3%,39.7%,.102,15,49,9,5,0,6,5,6,23,2,0,0,Clemson
+Tre Phelps,Pittsburgh Pirates,258,9,3B,A,22,74,.175,.338,.246,.583,1,5,10.8%,23.0%,.070,17,57,10,1,0,8,6,8,17,7,2,2,Georgia
+Charlie Scholvin,Minnesota Twins,437,15,SS,A,21,78,.183,.359,.200,.559,0,3,12.8%,10.3%,.017,20,60,11,1,0,10,2,10,8,7,1,2,Toledo
+Wills Maginnis,Boston Red Sox,334,11,SS,A,21,81,.133,.358,.200,.558,1,6,17.3%,13.6%,.067,17,60,8,1,0,16,3,14,11,7,0,0,Georgia State
+Matt Quintanar,Philadelphia Phillies,489,16,C,A,22,53,.240,.283,.260,.543,0,0,5.7%,11.3%,.020,14,50,12,1,0,8,4,3,6,0,0,0,Texas Tech
+Brayden Dowd,Arizona Diamondbacks,88,3,OF,A,22,107,.165,.280,.253,.533,1,2,14.0%,19.6%,.088,23,91,15,5,0,12,9,15,21,0,1,1,Florida State
+Kolby Branch,Texas Rangers,237,8,SS,A,23,95,.175,.280,.250,.530,1,3,11.6%,25.3%,.075,22,80,14,3,0,11,6,11,24,1,1,2,Georgia
+Grady Emerson,Tampa Bay Rays,2,1,SS,A,18,60,.176,.283,.216,.499,0,2,13.3%,21.7%,.039,13,51,9,0,1,6,3,8,13,0,1,0,Fort Worth Christian HS
+Bear Harrison,New York Yankees,160,5,C,A,21,89,.149,.281,.216,.497,0,0,13.5%,30.3%,.068,20,74,11,3,1,10,9,12,27,2,1,0,Texas A&M
+Crew McChesney,Chicago White Sox,495,17,OF,A,21,64,.175,.266,.228,.494,0,2,10.9%,29.7%,.053,21,57,10,3,0,6,6,7,19,0,0,1,Brigham Young
+Dee Kennedy,St. Louis Cardinals,114,4,SS,A,21,92,.143,.283,.208,.490,1,6,14.1%,21.7%,.065,21,77,11,2,0,12,5,13,20,2,0,1,Kansas State
+Ryan Niedzwiedz,Colorado Rockies,434,15,1B,A,21,56,.143,.250,.224,.474,0,0,12.5%,28.6%,.082,15,49,7,2,1,4,2,7,16,0,0,0,Southern Illinois University Edwardsville
+Alex Hernandez,Athletics,143,5,3B,A,21,77,.164,.208,.260,.468,1,0,5.2%,32.5%,.096,21,73,12,2,1,8,6,4,25,0,0,0,Georgia Tech
+Tre Broussard,Cleveland Guardians,95,3,OF,A,21,14,.500,.571,.917,1.488,1,6,7.1%,14.3%,.417,3,12,6,2,0,4,2,1,2,1,0,0,Houston
+Eric Jeon,Seattle Mariners,310,10,2B,A,21,11,.556,.636,.778,1.414,0,0,9.1%,9.1%,.222,3,9,5,0,1,3,4,1,1,1,0,0,Stanford
+Lorenzo Carrier,Colorado Rockies,404,14,OF,A+,23,19,.474,.474,.684,1.158,0,0,0.0%,10.5%,.211,5,19,9,4,0,2,3,0,2,0,0,0,Pittsburgh
+Drew Smith,San Francisco Giants,448,15,3B,A,23,12,.333,.333,.667,1.000,1,0,0.0%,25.0%,.333,3,12,4,1,0,2,7,0,3,0,0,0,Oregon
+Luke Pettitte,New York Yankees,248,8,TWP,A,21,46,.250,.348,.600,.948,4,0,10.9%,30.4%,.350,11,40,10,2,0,8,9,5,14,1,0,0,Dallas Baptist
+Kyeler Thompson,Los Angeles Dodgers,283,9,OF,A,22,22,.368,.455,.474,.928,0,0,9.1%,9.1%,.105,5,19,7,0,1,2,1,2,2,1,0,1,Texas Tech
+Trevor Condon,St. Louis Cardinals,13,1,OF,A,18,31,.321,.387,.536,.923,1,2,9.7%,19.4%,.214,7,28,9,3,0,3,5,3,6,0,0,1,Etowah HS
+Wessley Roberson,Miami Marlins,115,4,OF,A,18,25,.278,.480,.389,.869,0,4,28.0%,36.0%,.111,6,18,5,2,0,8,1,7,9,0,0,0,Glynn Academy HS
+Chris Katz,Arizona Diamondbacks,266,9,1B,A+,23,44,.289,.386,.447,.834,1,0,9.1%,20.5%,.158,10,38,11,3,0,6,5,4,9,2,0,0,Mercer
+Petey Soto Jr.,Houston Astros,541,18,SS,A,21,38,.310,.474,.345,.819,0,1,18.4%,28.9%,.034,12,29,9,1,0,7,6,7,11,2,0,2,Utah Tech
+Blake Cyr,New York Yankees,548,18,OF,A,23,45,.278,.400,.417,.817,1,4,13.3%,28.9%,.139,11,36,10,2,0,8,5,6,13,2,1,0,Florida
+Lane Haworth,Philadelphia Phillies,549,18,OF,A,21,23,.250,.478,.313,.791,0,1,26.1%,17.4%,.063,6,16,4,1,0,3,0,6,4,1,0,0,Texas-San Antonio
+Ben Cleary,Cleveland Guardians,363,12,SS,A,21,46,.282,.391,.359,.750,0,3,13.0%,19.6%,.077,11,39,11,3,0,6,7,6,9,1,0,2,Santa Clara
+Dominic Kibler,Atlanta Braves,352,12,C,A,21,36,.167,.417,.333,.750,1,1,19.4%,27.8%,.167,10,24,4,1,0,6,2,7,10,4,1,0,Wisconsin-Milwaukee
+Chris Hacopian,Washington Nationals,11,1,2B,A+,22,48,.275,.396,.350,.746,1,2,16.7%,16.7%,.075,13,40,11,0,0,5,1,8,8,0,0,1,Texas A&M
+Carlos Sanchez,Baltimore Orioles,290,10,UT,A,22,48,.229,.417,.314,.731,0,5,18.8%,10.4%,.086,13,35,8,1,1,6,5,9,5,3,1,3,LSU Shreveport
+Cam Kozeal,Miami Marlins,87,3,SS,A,22,48,.214,.313,.405,.717,2,1,12.5%,20.8%,.190,10,42,9,2,0,6,3,6,10,0,0,1,Arkansas
+Mason Eckelman,Seattle Mariners,250,8,C,A,22,29,.200,.310,.400,.710,1,0,13.8%,20.7%,.200,6,25,5,2,0,5,3,4,6,0,0,0,Ohio State
+Roch Cholowsky,Chicago White Sox,1,1,SS,A+,21,46,.167,.326,.333,.659,1,3,15.2%,19.6%,.167,9,36,6,3,0,4,10,7,9,2,1,0,UCLA
+Peyton Bonds,San Francisco Giants,90,3,OF,A,21,15,.286,.333,.286,.619,0,0,6.7%,26.7%,.000,3,14,4,0,0,2,2,1,4,0,0,0,Rutgers
+Tyler Spangler,Philadelphia Phillies,36,1,SS,A,19,42,.176,.310,.294,.604,1,0,14.3%,23.8%,.118,9,34,6,1,0,9,6,6,10,1,1,0,De La Salle HS
+Brady Ballinger,Detroit Tigers,216,7,1B,A,21,42,.176,.333,.265,.598,0,0,19.0%,21.4%,.088,13,34,6,3,0,7,2,8,9,0,0,0,Kansas
+Rashawn Galloway,Houston Astros,481,16,C,A,23,24,.167,.375,.222,.597,0,0,20.8%,8.3%,.056,8,18,3,1,0,6,3,5,2,1,0,0,Texas State
+Maddox Molony,Detroit Tigers,187,6,SS,A,22,25,.227,.320,.227,.547,0,1,8.0%,20.0%,.000,8,22,5,0,0,3,3,2,5,1,0,0,Oregon
+Tyson LeBlanc,Detroit Tigers,61,2,SS,A,21,24,.217,.250,.261,.511,0,0,4.2%,33.3%,.043,7,23,5,1,0,2,1,1,8,0,0,0,Kansas
+Augie Lopez,San Diego Padres,305,10,C,A,21,40,.111,.179,.306,.485,2,0,7.5%,27.5%,.194,13,36,4,1,0,5,4,3,11,0,0,1,USC
+Tanner Marsh,Athletics,261,9,2B,A+,21,45,.139,.311,.139,.450,0,4,17.8%,37.8%,.000,11,36,5,0,0,5,1,8,17,1,0,0,Liberty
+Jack Lausch,Cincinnati Reds,512,17,OF,A+,22,37,.094,.216,.219,.435,1,1,10.8%,43.2%,.125,13,32,3,1,0,3,4,4,16,1,0,1,Northwestern
+Hideki Prather,Minnesota Twins,497,17,C,A,22,48,.128,.250,.179,.429,0,0,10.4%,18.8%,.051,14,39,5,2,0,5,2,5,9,2,2,0,California
+Bayram Hot,New York Yankees,308,10,SS,A,22,18,.077,.333,.077,.410,0,3,22.2%,44.4%,.000,4,13,1,0,0,3,0,4,8,1,0,0,Louisville
+Owen Clyne,Philadelphia Phillies,459,15,SS,A,22,5,.200,.200,.200,.400,0,0,0.0%,40.0%,.000,2,5,1,0,0,0,0,0,2,0,0,0,George Mason
+Kooper Schulte,New York Mets,600,20,SS,A,22,46,.128,.261,.128,.389,0,1,13.0%,41.3%,.000,12,39,5,0,0,6,3,6,19,1,0,1,U Iowa
